@@ -1,5 +1,6 @@
-| Tables   |      Are      |  Cool |
-|----------|:-------------:|------:|
-| col 1 is |  left-aligned | $1600 |
-| col 2 is |    centered   |   $12 |
-| col 3 is | right-aligned |    $1 |
+| IP Address    |  Hostname     | Login   |
+|---------------|-------------|--------|
+| 20.211.99.110 |  application  | group-f |
+| 20.211.101.255|  backup       | group-f |
+| 20.211.101.209|  management   | group-f |
+| 20.211.99.216 |  database     | group-f |
