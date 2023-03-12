@@ -1,0 +1,1 @@
+ * Hosts: ```/etc/hosts```
