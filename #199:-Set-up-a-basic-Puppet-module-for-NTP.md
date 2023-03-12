@@ -20,3 +20,5 @@ We then added the include ```ntp_service``` line for each node inside of the ```
 
 Finally we SSH into each client machine and run the command: ```sudo puppet agent --server=mgmt-x.foo.org.nz --no-daemonize --verbose --onetime```
 
+![image](https://user-images.githubusercontent.com/71423497/224534669-3932fec0-e07d-4c89-a026-f898170e2503.png)
+
