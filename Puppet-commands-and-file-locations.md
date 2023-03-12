@@ -1,1 +1,2 @@
- * Hosts: ```/etc/hosts```
+* Hosts: ```/etc/hosts```
+* Modules location: ```/etc/puppetlabs/code/modules``` 
