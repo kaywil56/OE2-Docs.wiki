@@ -1,6 +1,6 @@
 | IP Address    |  Hostname     | Login   |
 |---------------|-------------|--------|
-| 20.211.99.110 |  application  | group-f |
-| 20.211.101.255|  backup       | group-f |
-| 20.211.101.209|  management   | group-f |
-| 20.211.99.216 |  database     | group-f |
+| 68.218.36.114 |  application  | group-f |
+| 68.218.36.106|  backup       | group-f |
+| 20.5.92.153   |  management   | group-f |
+| 68.218.36.100 |  database     | group-f |
