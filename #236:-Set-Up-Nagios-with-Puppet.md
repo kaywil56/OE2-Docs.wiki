@@ -9,6 +9,8 @@
 ## Install class
 - class that installs the nagios3 package and the apache2-utils package.
 
+
+
 - add include nagios to the management node.
 
 ![8680837d-b438-4464-9506-1f0f8932b31e](https://user-images.githubusercontent.com/71624904/225191926-bdc89016-b773-4907-9c39-c6d1fefd10f4.jpg)
