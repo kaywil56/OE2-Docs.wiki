@@ -36,6 +36,14 @@
 
 ![image](https://user-images.githubusercontent.com/71624904/225262669-8edbf0d2-b299-4a80-aacf-0ebde27646f3.png)
 
+- had to install nagios-core
+
 ![image](https://user-images.githubusercontent.com/71624904/225450410-11a51cd5-023a-4fc9-b8b0-8b0a08eb4409.png)
+
+- ping_check failed at hostname/address
+
+![image](https://user-images.githubusercontent.com/71624904/225498456-d25c39ce-261f-468b-b6f4-78037c53216d.png)
+
+- fixed ping check by changing hostname of database to db.foo.org.nz
 
 ![image](https://user-images.githubusercontent.com/71624904/225495936-ec0e2a18-5b4b-4526-b54d-176bf22d647d.png)
