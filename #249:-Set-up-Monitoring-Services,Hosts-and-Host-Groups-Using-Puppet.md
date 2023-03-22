@@ -14,3 +14,13 @@ We then went to the following address to check for updates ```20.5.92.153/nagios
 ### Configuring host groups
 
 The next step is to set up some host groups for both SSH and database
+
+![f9f747fa-0c0d-4bb1-87fb-7f1c23aac6d8](https://user-images.githubusercontent.com/71423497/226796367-dd87520c-8452-46e8-bf0f-382724dd7d65.jpg)
+
+We then repeated the process from above and pulled the updates and restarted nagios. <br>
+Once went to ```20.5.92.153/nagios3``` and clicked on the hostgroups category
+
+![1658f6cf-5c2c-46e5-9501-9c5bf63572ef](https://user-images.githubusercontent.com/71423497/226796396-24bf1eee-9ab7-4fa5-902d-20860c9687bb.jpg)
+
+### Setting up services
+Finally we added configurations for SSH and MariaDB monitoring
