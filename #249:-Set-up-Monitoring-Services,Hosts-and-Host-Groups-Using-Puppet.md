@@ -24,3 +24,9 @@ Once went to ```20.5.92.153/nagios3``` and clicked on the hostgroups category
 
 ### Setting up services
 Finally we added configurations for SSH and MariaDB monitoring
+
+![image](https://user-images.githubusercontent.com/71624904/227072302-fc64bc5a-e462-41bc-831b-ab14e17c4916.png)
+
+
+![image](https://user-images.githubusercontent.com/71624904/227072204-6e6b82d9-50c9-4c28-a5da-bf51bbe062ff.png)
+
