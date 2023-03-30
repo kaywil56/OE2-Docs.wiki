@@ -18,5 +18,14 @@ The first step was to install the NRPE plugin on management
 Then to create a hostgroup for remote disks
 
 ![](https://cdn.discordapp.com/attachments/772573749512765510/1090466569324331119/image.png)
+
+And a nagios service for NRPE <br>
+![](https://cdn.discordapp.com/attachments/772573749512765510/1090790449528184912/image.png)  <br>
 ![](https://cdn.discordapp.com/attachments/772573749512765510/1090481429982494830/image.png)
 ![](https://cdn.discordapp.com/attachments/772573749512765510/1090481491911376926/image.png)
+
+Next we repeated the process for backup and application and got the following:
+![image](https://user-images.githubusercontent.com/71423497/228698991-3fa5ce52-8e64-4e08-b5fe-b4acf7747c00.png)
+
+
+
