@@ -7,3 +7,14 @@ Turns out our local sql dump had filled up all the space on our database machine
 
 We removed all these backups and updated our script to delete backups automatically so our disk wont get full again. 
 
+## The next day..
+Logged in to find our problems were not quite over.  
+After some further investigation into our disk space problem we found:  
+There was bloatware on all our machines, we had to locate and remove this.  
+
+Machines effected by bloatware:  
+Management, Application, Database
+We found the effected directory in Management at: ```/etc/puppetlabs/environments/production/tmp```   
+We found the effected directory in Database at:   
+We found the effected directory in Application at: ```/var/www/owncloud/data```  
+
