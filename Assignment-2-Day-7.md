@@ -13,8 +13,12 @@ After some further investigation into our disk space problem we found:
 There was bloatware on all our machines, we had to locate and remove this.  
 
 Machines effected by bloatware:  
-Management, Application, Database
-We found the effected directory in Management at: ```/etc/puppetlabs/environments/production/tmp```   
+Management, Application, Database  
+
+We found the effected directory in Management at:  
+```/etc/puppetlabs/environments/production/tmp```   
 We found the effected directory in Database at:   
-We found the effected directory in Application at: ```/var/www/owncloud/data```  
+
+We found the effected directory in Application at:  
+```/var/www/owncloud/data```  
 
