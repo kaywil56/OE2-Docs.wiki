@@ -67,5 +67,5 @@ We tested the password change on login for both a standard user and a staff memb
 ![](https://cdn.discordapp.com/attachments/772573749512765510/1115785442126729336/image.png)
 
 ## Creating Owncloud users
-We also create 6 owncloud users for each group (A-G) <br>
+We also create 6 owncloud users for each group (A-G) <br><br>
 ![](https://cdn.discordapp.com/attachments/772573749512765510/1115784777958699088/image.png)
