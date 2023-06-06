@@ -54,6 +54,13 @@ done
 Display the number of users created
 echo "$num_users users have been created"
 ```
-
+## Running the scripts
+We ran the above scripts on all of our servers <br>
+* Database
+* Backup
+* Management
+* Application <br><br>
+![](https://cdn.discordapp.com/attachments/772573749512765510/1115785266171498577/image.png)
 ## Creating Owncloud users
-We also create 6 owncloud users for each group (A-G)
+We also create 6 owncloud users for each group (A-G) <br>
+![](https://cdn.discordapp.com/attachments/772573749512765510/1115784777958699088/image.png)
