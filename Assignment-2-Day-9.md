@@ -1,4 +1,4 @@
-# Creating 10 staff members
+## Creating 10 staff members
 We created a shell script to speed up the process of creating 10 staff members
 ```bash
 #!/bin/bash
@@ -27,3 +27,33 @@ done
 Display the number of users created
 echo "10 users have been created"
 ```
+
+## Creating 25 standard users
+We did the same with the 25 standard users
+```bash
+#!/bin/bash
+
+Set the number of users to create
+num_users=25
+
+Set a default password for new users
+default_password="password@oe22023"
+
+for ((i=1; i<=num_users; i++))
+do
+    # Generate the username
+    username="standarduser$i"
+
+    # Add the user and set the default password
+    useradd -p $(openssl passwd -1 "$default_password") $username
+
+    # Force password change on first login
+    chage -d 0 $username
+done
+
+Display the number of users created
+echo "$num_users users have been created"
+```
+
+## Creating Owncloud users
+We also create 6 owncloud users for each group (A-G)
