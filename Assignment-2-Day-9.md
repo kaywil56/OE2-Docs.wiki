@@ -25,4 +25,5 @@ Force password change on first login
 done
 
 Display the number of users created
-echo "10 users have been created"```
+echo "10 users have been created"
+```
