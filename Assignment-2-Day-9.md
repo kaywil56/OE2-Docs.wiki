@@ -1,6 +1,6 @@
 # Creating 10 staff members
 We created a shell script to speed up the process of creating 10 staff members
-```
+```bash
 #!/bin/bash
 
 Set the group name
