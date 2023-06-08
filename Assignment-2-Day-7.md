@@ -26,6 +26,4 @@ We found the effected directory in Application at:
 
 
 ## After the bloatware was removed  
-We noticed the ownCloud was not running, this was either caused by the bloatware itself,  
-or the recovery process we took to remove the bloatware.  
-
+The ownCloud service was back up and runnig
