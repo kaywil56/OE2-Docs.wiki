@@ -28,6 +28,4 @@ We found the effected directory in Application at:
 ## After the bloatware was removed  
 We noticed the ownCloud was not running, this was either caused by the bloatware itself,  
 or the recovery process we took to remove the bloatware.  
-We decided to replace our damaged ownCloud with a new copy.  
-We did this to ensure the effects of the bloatware were completely removed. 
 
