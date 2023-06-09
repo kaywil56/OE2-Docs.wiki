@@ -3,9 +3,17 @@ Install Lynis Audit Tool for ubuntu.
 
 ## Management Machine Audit  
 
+Running the Lynis Audit Tool on Management Machine:  
+![](https://cdn.discordapp.com/attachments/772573749512765510/1116517465380372570/image.png)  
 
-## Application Machine Audit  
-Running the Lynis Audit on Application Machine:  
+We found that a reboot was likely needed on the Management Server:  
+![](https://cdn.discordapp.com/attachments/772573749512765510/1116517616840876052/image.png)
+
+
+
+## Application Machine Audit   
+
+Running the Lynis Audit Tool on Application Machine:  
 ![](https://cdn.discordapp.com/attachments/772573749512765510/1116504740809945179/image.png)  
 
 Looking through the Audit output we found some important information, such as,  
@@ -37,5 +45,17 @@ downloading or installing malicious files.
 ![](https://cdn.discordapp.com/attachments/772573749512765510/1116510988846501969/image.png)  
 
 ## Database Machine Audit  
+
 Running the Lynis Audit Tool on the Database Machine:  
-![](https://cdn.discordapp.com/attachments/772573749512765510/1116514229810368542/image.png)
+![](https://cdn.discordapp.com/attachments/772573749512765510/1116514229810368542/image.png)  
+
+There is no password protecting the databases which could allow a malicious user to gain access to sensitive information:  
+![](https://cdn.discordapp.com/attachments/772573749512765510/1116514783638851624/image.png)  
+
+Our SMTP banner announces the software version which could be used maliciously:  
+![](https://cdn.discordapp.com/attachments/772573749512765510/1116515837050896415/image.png)  
+
+
+
+
+
